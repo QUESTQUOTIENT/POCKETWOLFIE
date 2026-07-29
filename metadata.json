@@ -1,0 +1,6 @@
+{
+  "name": "Wolfies RPG",
+  "description": "A GBA-style top-down RPG featuring collectible creatures called Wolfies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
